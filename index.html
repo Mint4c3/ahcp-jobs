@@ -1,0 +1,561 @@
+<!DOCTYPE html>
+<html class="no-js" lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="x-ua-compatible" content="ie=edge" />
+  <title>Automatic Hang Clothes Protector – Smart Laundry Protection</title>
+  <meta name="description" content="AHCP – The Automatic Hang Clothes Protector. Keeps your clothes dry and safe with smart rain-detection technology." />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <!-- ===== CSS ===== -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.0-alpha2/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+
+  <!-- ========================= HERO SECTION ========================= -->
+  <section id="home" class="hero-section-wrapper-2">
+    <div class="hero-bg"></div>
+
+    <!-- HEADER -->
+    <header class="header header-2">
+      <div class="container">
+        <div class="row">
+          <div class="col-12">
+            <nav class="navbar navbar-expand-lg">
+              <a class="navbar-brand" href="#home">
+                AHCP <span>·</span> Smart
+              </a>
+
+              <button class="navbar-toggler" type="button" id="navToggler"
+                aria-expanded="false" aria-label="Toggle navigation">
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+                <span class="toggler-icon"></span>
+              </button>
+
+              <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto align-items-lg-center">
+                  <li class="nav-item"><a class="page-scroll active" href="#home">Home</a></li>
+                  <li class="nav-item"><a class="page-scroll" href="#features">Features</a></li>
+                  <li class="nav-item"><a class="page-scroll" href="#about">About</a></li>
+                  <li class="nav-item"><a class="page-scroll" href="#process">How It Works</a></li>
+                  <li class="nav-item"><a class="page-scroll" href="#contact">Contact</a></li>
+                </ul> 
+              </div>
+            </nav>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- HERO CONTENT -->
+    <div class="hero-section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <div>
+              <div class="hero-tag">
+                <div class="hero-tag-dot"></div>
+                Automatic Hang Clothes Protector
+              </div>
+            </div>
+            <h2 style="font-family:'Syne',sans-serif;font-size:clamp(1.1rem,2vw,1.4rem);font-weight:700;color:var(--white);letter-spacing:.04em;margin-bottom:12px;visibility:visible;opacity:1;">
+              Automatic Hang <span style="color:var(--sky);">Clothes Protector</span>
+            </h2>
+            <h1 class="hero-title wow fadeInUp" data-wow-delay=".25s">
+              Protect Your Clothes<br><span>Automatically</span>
+            </h1>
+            <p class="hero-desc wow fadeInUp" data-wow-delay=".4s">
+              The Automatic Hang Clothes Protector uses rain sensors and a motorized mechanism
+              to retract your hanging laundry indoors the moment weather turns bad —
+              so you never rush home for your clothes again.
+            </p>
+            <div class="d-flex flex-wrap gap-3 wow fadeInUp" data-wow-delay=".55s">
+              <a href="#features" class="btn-primary-c page-scroll">
+                <i class="fa fa-star"></i> Discover Features
+              </a>
+              <a href="#process" class="btn-outline-c page-scroll">
+                <i class="fa fa-play-circle"></i> See Demo
+              </a>
+            </div>
+          </div>
+
+          <div class="col-lg-6 wow fadeInRight" data-wow-delay=".2s">
+            <div class="hero-demo-box p-3">
+              <div class="demo-area" id="heroDemo">
+                <div class="sun" id="heroSun"></div>
+                <div class="cloud cloud1"></div>
+                <div class="demo-status dry" id="heroStatus">☀️ Clothes Drying Safely</div>
+                <div class="rain-container" id="heroRain"></div>
+                <div class="ground"></div>
+                <div class="house">
+                  <div class="house-roof"></div>
+                  <div class="house-wall">
+                    <div class="window window-left"></div>
+                    <div class="window window-right"></div>
+                    <div class="door"><div class="door-knob"></div></div>
+                  </div>
+                </div>
+                <div class="clothesline-container" id="heroClothesline">
+                  <div class="pole pole-left"></div>
+                  <div class="pole pole-right"></div>
+                  <div class="line"></div>
+                  <div class="cloth cloth1"></div>
+                  <div class="cloth cloth2"></div>
+                  <div class="cloth cloth3"></div>
+                  <div class="cloth cloth4"></div>
+                </div>
+              </div>
+              <div class="demo-controls">
+                <button class="demo-btn rain-btn" id="heroRainBtn">🌧️ Start Rain</button>
+                <button class="demo-btn stop-btn" id="heroStopBtn">☀️ Stop Rain</button>
+                <button class="demo-btn toggle-btn" id="heroToggleBtn">⬅️ Retract Clothes</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FEATURES / FUNCTION ========================= -->
+  <section id="features" class="section-pad feature-bg">
+    <div class="container">
+      <div class="row justify-content-center mb-60">
+        <div class="col-lg-7 text-center">
+          <span class="section-label wow fadeInUp" data-wow-delay=".1s">What It Does</span>
+          <h2 class="section-title wow fadeInUp" data-wow-delay=".2s">Smart <span>Features</span> Built for Your Life</h2>
+          <p class="section-desc mx-auto wow fadeInUp" data-wow-delay=".3s">
+            The AHCP combines intelligent sensing with a reliable mechanical system to give your clothes
+            round-the-clock protection from rain, dust, and pollution.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".1s">
+            <div class="feature-icon"><i class="fa fa-cloud-rain"></i></div>
+            <h5>Rain Detection Sensor</h5>
+            <p>Capacitive rain sensors detect moisture the moment rain begins and trigger the retraction mechanism automatically — no manual input needed.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".25s">
+            <div class="feature-icon"><i class="fa fa-bolt"></i></div>
+            <h5>Instant Auto-Retraction</h5>
+            <p>A high-torque motor drives the sliding rail system, moving the full clothesline under the roof canopy within seconds of rain detection.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".4s">
+            <div class="feature-icon"><i class="fa fa-sun"></i></div>
+            <h5>Auto-Extend on Clear Sky</h5>
+            <p>When sensors confirm the rain has stopped and sunlight returns, the system automatically extends the line back out for continued drying.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".1s">
+            <div class="feature-icon"><i class="fa fa-mobile-alt"></i></div>
+            <h5>Manual Override</h5>
+            <p>Take control anytime with the one-touch override button or optional mobile app, letting you retract or extend clothes on demand.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".25s">
+            <div class="feature-icon"><i class="fa fa-shield-alt"></i></div>
+            <h5>Dust & Pollution Guard</h5>
+            <p>When retracted, a protective cover shields clothes from dust, smoke, and airborne particles — keeping them fresh and clean.</p>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6">
+          <div class="feature-card wow fadeInUp" data-wow-delay=".4s">
+            <div class="feature-icon"><i class="fa fa-leaf"></i></div>
+            <h5>Energy Efficient</h5>
+            <p>Low-power motor design with smart standby mode draws minimal electricity, making it eco-friendly and affordable to run daily.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= ABOUT / IMPORTANCE ========================= -->
+  <section id="about" class="section-pad">
+    <div class="container">
+      <div class="row align-items-center g-5">
+        <!-- Visual side: CSS house scene -->
+        <div class="col-lg-6 wow fadeInLeft" data-wow-delay=".2s">
+          <div style="background:var(--card); border:1px solid var(--border); border-radius:20px; padding:24px;">
+            <div style="background:linear-gradient(to bottom,#87CEEB,#B8E6F5,#90EE90); border-radius:12px; height:280px; position:relative; overflow:hidden;">
+              <!-- mini scene -->
+              <div style="position:absolute;top:30px;right:50px;width:50px;height:50px;background:radial-gradient(#FFD700,#FFA500);border-radius:50%;box-shadow:0 0 25px rgba(255,215,0,.5);"></div>
+              <div style="position:absolute;bottom:0;left:0;right:0;height:80px;background:linear-gradient(to bottom,#7CB342,#558B2F);"></div>
+              <div style="position:absolute;bottom:80px;right:20px;width:280px;height:200px;">
+                <div style="position:absolute;top:0;left:-30px;width:0;height:0;border-left:170px solid transparent;border-right:170px solid transparent;border-bottom:90px solid #8B4513;"></div>
+                <div style="position:absolute;bottom:0;width:100%;height:150px;background:linear-gradient(to right,#D4A373,#C9944A,#D4A373);border:2px solid #8B6F47;">
+                  <div style="position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:55px;height:90px;background:#654321;border:2px solid #4A2511;border-bottom:none;border-radius:5px 5px 0 0;"></div>
+                </div>
+              </div>
+              <!-- Clothesline visual -->
+              <div style="position:absolute;bottom:95px;left:20px;width:200px;">
+                <div style="width:6px;height:110px;background:#8B7355;position:absolute;left:0;bottom:0;border-radius:3px;"></div>
+                <div style="width:6px;height:110px;background:#8B7355;position:absolute;right:0;bottom:0;border-radius:3px;"></div>
+                <div style="position:absolute;top:15px;left:6px;right:6px;height:2px;background:#2C3E50;"></div>
+                <div style="position:absolute;top:17px;left:20px;width:30px;height:40px;background:linear-gradient(135deg,#FF6B9D,#C44569);border-radius:3px;"></div>
+                <div style="position:absolute;top:17px;left:65px;width:30px;height:40px;background:linear-gradient(135deg,#4A90E2,#357ABD);border-radius:3px;"></div>
+                <div style="position:absolute;top:17px;left:110px;width:30px;height:40px;background:linear-gradient(135deg,#52C234,#3A9B1F);border-radius:3px;"></div>
+                <div style="position:absolute;top:17px;left:155px;width:30px;height:40px;background:linear-gradient(135deg,#FFA500,#FF8C00);border-radius:3px;"></div>
+              </div>
+              <!-- Importance label overlay -->
+              <div style="position:absolute;top:16px;left:16px;background:rgba(4,17,26,.85);border:1px solid var(--border);border-radius:10px;padding:10px 14px;">
+                <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:.85rem;color:var(--sky);">Why It Matters</div>
+                <div style="font-size:.75rem;color:var(--text);margin-top:2px;">Peace of mind, every day</div>
+              </div>
+            </div>
+            <!-- Counter row inside card -->
+            <div class="counter-row mt-4">
+              <div class="counter-item">
+                <div class="count countup" cup-end="99" cup-append="%">0%</div>
+                <p>Clothes Protected</p>
+              </div>
+              <div class="counter-item">
+                <div class="count countup" cup-end="5" cup-append="s">0s</div>
+                <p>Retraction Speed</p>
+              </div>
+              <div class="counter-item">
+                <div class="count countup" cup-end="24" cup-append="/7">0/7</div>
+                <p>Always Active</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-6">
+          <span class="section-label wow fadeInUp" data-wow-delay=".1s">Why It Matters</span>
+          <h2 class="section-title wow fadeInUp" data-wow-delay=".2s">
+            Importance of <span>AHCP</span> in Daily Life
+          </h2>
+          <div class="divider-line wow fadeInUp" data-wow-delay=".25s"></div>
+          <p class="section-desc mb-4 wow fadeInUp" data-wow-delay=".3s">
+            The Automatic Hang Clothes Protector is important because it helps people save time and effort.
+            It keeps clothes from getting wet or dirty, which helps them stay in good condition — especially
+            valuable in places where weather changes quickly without warning.
+          </p>
+          <p class="section-desc mb-4 wow fadeInUp" data-wow-delay=".38s">
+            It gives owners real peace of mind, eliminating the constant worry about clothes left outside.
+            By protecting garments from rain, dust, and pollution, clothes remain cleaner and ready to wear,
+            extending their lifespan and reducing laundry frequency.
+          </p>
+
+          <div class="row g-3 mt-2">
+            <div class="col-12 wow fadeInUp" data-wow-delay=".42s">
+              <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa fa-clock"></i></div>
+                <div class="benefit-text">
+                  <h6>Time-Saving Automation</h6>
+                  <p>No more rushing home when you see storm clouds — the device handles everything for you.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 wow fadeInUp" data-wow-delay=".5s">
+              <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa fa-heart"></i></div>
+                <div class="benefit-text">
+                  <h6>Extends Clothing Lifespan</h6>
+                  <p>Prevents color fading, shrinking, and fiber damage from repeated rain soaking.</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-12 wow fadeInUp" data-wow-delay=".58s">
+              <div class="benefit-card">
+                <div class="benefit-icon"><i class="fa fa-brain"></i></div>
+                <div class="benefit-text">
+                  <h6>Peace of Mind 24/7</h6>
+                  <p>Works while you're at work, asleep, or away — continuous protection you can trust.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          <a href="#order" class="btn-primary-c mt-4 d-inline-flex wow fadeInUp page-scroll" data-wow-delay=".6s">
+            <i class="fa fa-arrow-right"></i> Get Yours Today
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= HOW IT WORKS (PROCESS) + INTERACTIVE DEMO ========================= -->
+  <section id="process" class="section-pad steps-section">
+    <div class="container">
+      <div class="row justify-content-center mb-60">
+        <div class="col-lg-7 text-center">
+          <span class="section-label wow fadeInUp" data-wow-delay=".1s">The Process</span>
+          <h2 class="section-title wow fadeInUp" data-wow-delay=".2s">How <span>AHCP</span> Works</h2>
+          <p class="section-desc mx-auto wow fadeInUp" data-wow-delay=".3s">
+            A simple, reliable 4-step process that runs entirely on its own — protecting your clothes from the moment rain is detected.
+          </p>
+        </div>
+      </div>
+
+      <div class="row g-4" style="margin-top: 12px; margin-bottom: 56px;">
+        <div class="col-md-6 col-lg-3">
+          <div class="step-col-wrap">
+            <div class="step-card wow fadeInUp" data-wow-delay=".1s">
+              <div class="step-number">1</div>
+              <div class="step-icon-wrap"><i class="fa fa-tint"></i></div>
+              <h5>Rain Detected</h5>
+              <p>The capacitive rain sensor on the outer pole detects the first raindrops and immediately sends a signal to the control unit.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-col-wrap">
+            <div class="step-card wow fadeInUp" data-wow-delay=".25s">
+              <div class="step-number">2</div>
+              <div class="step-icon-wrap"><i class="fa fa-cog"></i></div>
+              <h5>Motor Activates</h5>
+              <p>The control unit triggers the motorized sliding rail, which begins pulling the clothesline toward the covered area smoothly.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-col-wrap">
+            <div class="step-card wow fadeInUp" data-wow-delay=".4s">
+              <div class="step-number">3</div>
+              <div class="step-icon-wrap"><i class="fa fa-home"></i></div>
+              <h5>Clothes Retracted</h5>
+              <p>Within seconds, all hanging garments are safely positioned under the roof canopy, completely sheltered from rain and wind.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="step-col-wrap">
+            <div class="step-card wow fadeInUp" data-wow-delay=".55s">
+              <div class="step-number">4</div>
+              <div class="step-icon-wrap"><i class="fa fa-sun"></i></div>
+              <h5>Auto-Return</h5>
+              <p>Once the sensor confirms clear skies, the system automatically extends the line back outdoors so drying can resume.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Full interactive demo -->
+      <div class="row justify-content-center wow fadeInUp" data-wow-delay=".2s">
+        <div class="col-lg-10">
+          <div style="background:var(--card);border:1px solid var(--border);border-radius:20px;padding:28px;">
+            <h5 style="color:var(--white);text-align:center;margin-bottom:20px;font-size:1rem;">
+              <i class="fa fa-play-circle" style="color:var(--sky);margin-right:8px;"></i>
+              Interactive Demonstration — Try It Yourself
+            </h5>
+            <div class="demo-area" id="mainDemo">
+              <div class="sun" id="mainSun"></div>
+              <div class="cloud cloud1"></div>
+              <div class="demo-status dry" id="mainStatus">☀️ Sunny – Clothes Drying</div>
+              <div class="rain-container" id="mainRain"></div>
+              <div class="ground"></div>
+              <div class="house">
+                <div class="house-roof"></div>
+                <div class="house-wall">
+                  <div class="window window-left"></div>
+                  <div class="window window-right"></div>
+                  <div class="door"><div class="door-knob"></div></div>
+                </div>
+              </div>
+              <div class="clothesline-container" id="mainClothesline">
+                <div class="pole pole-left"></div>
+                <div class="pole pole-right"></div>
+                <div class="line"></div>
+                <div class="cloth cloth1"></div>
+                <div class="cloth cloth2"></div>
+                <div class="cloth cloth3"></div>
+                <div class="cloth cloth4"></div>
+              </div>
+            </div>
+            <div class="demo-controls">
+              <button class="demo-btn rain-btn" id="mainRainBtn">🌧️ Start Rain</button>
+              <button class="demo-btn stop-btn" id="mainStopBtn">☀️ Stop Rain</button>
+              <button class="demo-btn toggle-btn" id="mainToggleBtn">⬅️ Retract Clothes</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FUN FACT COUNTERS ========================= -->
+  <section class="section-pad-sm" style="background:linear-gradient(135deg,rgba(0,217,255,.06) 0%,rgba(4,255,230,.03) 100%); border-top:1px solid var(--border);">
+    <div class="container">
+      <div class="row text-center g-4">
+        <div class="col-6 col-md-3 wow fadeInUp" data-wow-delay=".1s">
+          <div class="countup" style="font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:var(--sky);" cup-end="2500" cup-append="+">0</div>
+          <p style="color:var(--text);font-size:.9rem;margin-top:6px;">Happy Customers</p>
+        </div>
+        <div class="col-6 col-md-3 wow fadeInUp" data-wow-delay=".25s">
+          <div class="countup" style="font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:var(--sky);" cup-end="5" cup-append="s">0</div>
+          <p style="color:var(--text);font-size:.9rem;margin-top:6px;">Retraction Speed</p>
+        </div>
+        <div class="col-6 col-md-3 wow fadeInUp" data-wow-delay=".4s">
+          <div class="countup" style="font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:var(--sky);" cup-end="99" cup-append="%">0</div>
+          <p style="color:var(--text);font-size:.9rem;margin-top:6px;">Success Rate</p>
+        </div>
+        <div class="col-6 col-md-3 wow fadeInUp" data-wow-delay=".55s">
+          <div class="countup" style="font-family:'Syne',sans-serif;font-size:3rem;font-weight:800;color:var(--sky);" cup-end="3" cup-append="yr">0</div>
+          <p style="color:var(--text);font-size:.9rem;margin-top:6px;">Warranty Coverage</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= CONTACT ========================= -->
+  <section id="contact" class="section-pad contact-section">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-lg-5 order-last order-lg-first">
+          <span class="section-label wow fadeInUp" data-wow-delay=".1s">Get in Touch</span>
+          <h2 class="section-title mb-4 wow fadeInUp" data-wow-delay=".2s">
+            Automatic Hang <span>Clothes Protector</span>
+          </h2>
+          <div class="wow fadeInUp" data-wow-delay=".35s">
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-phone"></i></div>
+              <div class="contact-info-text">
+                <span>Phone / Viber</span>
+                <p>+63 917 123 4567</p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-envelope"></i></div>
+              <div class="contact-info-text">
+                <span>Email</span>
+                <p><a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="98f0fdf4f4f7d8f9f0fbe8b5ebf5f9eaecb6e8f0">[email&#160;protected]</a></p>
+              </div>
+            </div>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><i class="fa fa-map-marker-alt"></i></div>
+              <div class="contact-info-text">
+                <span>Location</span>
+                <p>Pasig City, Metro Manila, Philippines</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="wow fadeInUp" data-wow-delay=".45s">
+            <p style="font-size:.85rem;color:var(--text);margin-bottom:10px;">Follow us</p>
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-lg-7 wow fadeInRight" data-wow-delay=".2s">
+          <div class="contact-form-card">
+            <h4 style="color:var(--white);font-size:1.3rem;margin-bottom:28px;">Send Us a Message</h4>
+            <form>
+              <div class="row g-3">
+                <div class="col-md-6">
+                  <label class="form-label">Your Name</label>
+                  <input type="text" class="form-control" placeholder="Juan dela Cruz" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Email Address</label>
+                  <input type="email" class="form-control" placeholder="you@email.com" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Phone Number</label>
+                  <input type="tel" class="form-control" placeholder="+63 9XX XXX XXXX" />
+                </div>
+                <div class="col-md-6">
+                  <label class="form-label">Subject</label>
+                  <input type="text" class="form-control" placeholder="Order / Support / Inquiry" />
+                </div>
+                <div class="col-12">
+                  <label class="form-label">Message</label>
+                  <textarea class="form-control" placeholder="Tell us about your order or questions..." rows="5"></textarea>
+                </div>
+                <div class="col-12">
+                  <button type="submit" class="btn-primary-c">
+                    <i class="fa fa-paper-plane"></i> Send Message
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========================= FOOTER ========================= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="row g-5">
+        <div class="col-xl-4 col-lg-4 col-md-6">
+          <div class="wow fadeInUp" data-wow-delay=".1s">
+            <div class="footer-brand">AHCP <span>Smart</span></div>
+            <p class="footer-desc">
+              Automatic Hang Clothes Protector — bringing smart weather automation to Filipino households. Keep your laundry safe, effortlessly.
+            </p>
+            <div class="social-links">
+              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-link"><i class="fab fa-tiktok"></i></a>
+            </div>
+          </div>
+        </div>
+        <div class="col-xl-2 col-lg-2 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".2s">
+          <h6 class="footer-heading">Quick Links</h6>
+          <ul class="footer-links">
+            <li><a href="#home" class="page-scroll">Home</a></li>
+            <li><a href="#features" class="page-scroll">Features</a></li>
+            <li><a href="#about" class="page-scroll">About</a></li>
+            <li><a href="#process" class="page-scroll">How It Works</a></li>
+            <li><a href="#contact" class="page-scroll">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-xl-3 col-lg-3 col-md-6 col-sm-6 wow fadeInUp" data-wow-delay=".3s">
+          <h6 class="footer-heading">Products</h6>
+          <ul class="footer-links">
+            <li><a href="#pricing">Basic Protect</a></li>
+            <li><a href="#pricing">Home Shield</a></li>
+            <li><a href="#pricing">Full Guard Pro</a></li>
+            <li><a href="#contact">Custom Orders</a></li>
+          </ul>
+        </div>
+        <div class="col-xl-3 col-lg-3 col-md-6 wow fadeInUp" data-wow-delay=".4s">
+          <h6 class="footer-heading">Support</h6>
+          <ul class="footer-links">
+            <li><a href="#contact">Order Now</a></li>
+            <li><a href="#contact">Installation Help</a></li>
+            <li><a href="#contact">Warranty Claims</a></li>
+            <li><a href="#contact">FAQ</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2025 AHCP Smart. All rights reserved. Designed with <span style="color:var(--sky);">♥</span> in the Philippines.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========================= SCROLL TOP ========================= -->
+  <a href="#home" class="scroll-top" id="scrollTop">
+    <i class="fa fa-chevron-up"></i>
+  </a>
+
+  <!-- ========================= JS ========================= -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.0.0-alpha2/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
